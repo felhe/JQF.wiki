@@ -25,5 +25,5 @@ A link to the full report of the project will follow once it is submitted.
 To use **Pest** with the JQF Maven plugin for fuzzing, select the `pest` fuzzing engine, e.g.:
 
 ```bash
-mvn jqf:fuzz -Dclass=<class> -Dmethod=<method> -Dengine=pest
+mvn jqf:fuzz -Dclass=<fully-qualified-class-name> -Dmethod=<method-name> -Dengine=pest
 ```
