@@ -6,6 +6,8 @@
 
 The aim of the project was to improve the performance of Zest. Pest does so by changing the *fitness function* of the input selection during the fuzzing process, rather than the mutation algorithm itself.
 
+The project was carried out by @sdruskat, @felhe, @Bilchreis, @LucasYerinc, @PythonLimited and Florian Kunz.
+
 A link to the full report of the project will follow once it is submitted.
 
 ## Fuzzing performantly with Pest
