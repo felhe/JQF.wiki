@@ -12,6 +12,14 @@ A link to the full report of the project will follow once it is submitted.
 
 ## Fuzzing performantly with Pest
 
+### Running from the command line
+
+1. Follow the Zest tutorial up until [**Step 5: Fuzz with Zest**](https://github.com/rohanpadhye/jqf/wiki/Fuzzing-with-Zest#step-5-fuzz-with-zest)
+2. Run the **`jqf-pest`** script:
+```bash
+/path/to/bin/jqf-pest -c .:$(/path/to/scripts/classpath.sh) CalendarTest testLeapYear
+```
+
 ### Using the Maven Plugin
 
 To use **Pest** with the JQF Maven plugin for fuzzing, select the `pest` fuzzing engine, e.g.:
